@@ -48,10 +48,10 @@
     </appender>
 
     <!-- 业务日志级别 -->
-    <logger name="com.holiday.cn" level="INFO"/>
+    <logger name="com.calendar.cn" level="INFO"/>
 
     <!-- MyBatis SQL：生产关掉，调试时改 INFO -->
-    <logger name="com.holiday.cn.infrastructure.mapper" level="WARN"/>
+    <logger name="com.calendar.cn.infrastructure.mapper" level="WARN"/>
 
     <root level="INFO">
         <appender-ref ref="CONSOLE"/>

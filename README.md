@@ -1,4 +1,4 @@
-# Work Calendar - 中国法定节假日数据管理系统
+# Work Calendar - 中国法定工作日管理系统
 
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-2.7.18-brightgreen.svg)](https://spring.io/projects/spring-boot)
