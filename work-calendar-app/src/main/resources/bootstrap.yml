@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: work-calendar
+
+  cloud:
+    nacos:
+      discovery:
+        ip: 192.168.11.221
+        server-addr: 10.1.2.190:8848
+        username: nacos
+        namespace: public
+        password: nacos
+        group: DEFAULT_GROUP
+      config:
+        server-addr: 10.1.2.190:8848
+        username: nacos
+        namespace: public
+        password: nacos
+        group: DEFAULT_GROUP
+        file-extension: yml
+        import-check:
+          enabled: false
+        # 扩展配置（新版本推荐用法）
+        extension-configs:
+          - data-id: work-calendar.yml
+            group: DEFAULT_GROUP
+            refresh: true

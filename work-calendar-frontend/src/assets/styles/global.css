@@ -1,0 +1,103 @@
+/* 全局样式 */
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell,
+    'Open Sans', 'Helvetica Neue', sans-serif;
+  font-size: 14px;
+  color: #303133;
+  background-color: #f5f7fa;
+}
+
+#app {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 滚动条美化 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #c0c4cc;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #909399;
+}
+
+/* Element Plus 主题变量覆盖 */
+:root {
+  --el-color-primary: #409eff;
+  --el-color-success: #67c23a;
+  --el-color-warning: #e6a23c;
+  --el-color-danger: #f56c6c;
+  --el-color-error: #f56c6c;
+  --el-color-info: #909399;
+  --el-border-radius-base: 6px;
+}
+
+/* 通用卡片间距 */
+.el-card {
+  margin-bottom: 16px;
+}
+
+/* 成功提示 - 绿色 3s 自动关闭（在 http.ts 拦截器中设置） */
+/* 失败提示 - 红色，持续显示，需用户手动关闭 */
+
+/* 响应式断点：平板 */
+@media (max-width: 992px) {
+  .el-dialog {
+    width: 80% !important;
+  }
+}
+
+/* 响应式断点：手机 */
+@media (max-width: 768px) {
+  body {
+    font-size: 13px;
+  }
+
+  .el-dialog {
+    width: 92% !important;
+  }
+
+  .el-card__body {
+    padding: 12px;
+  }
+
+  /* 移动端表格字体缩小 */
+  .el-table {
+    font-size: 12px;
+  }
+
+  .el-table__cell {
+    padding: 8px 4px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 12px;
+  }
+
+  /* 移动端分页简化 */
+  .el-pagination .el-pagination__sizes,
+  .el-pagination .el-pagination__jump {
+    display: none;
+  }
+}

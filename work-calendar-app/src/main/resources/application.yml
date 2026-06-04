@@ -1,0 +1,22 @@
+# 禁用 Nacos Config 强制检查（允许 Nacos 不可用时也能启动）
+spring:
+  cloud:
+    nacos:
+      config:
+        import-check:
+          enabled: false
+  
+  # 数据库配置（本地兜底，Nacos 可用时会被覆盖）
+  # 注意：由于 Nacos 配置加载时序问题，这里必须配置完整避免启动报错
+  datasource:
+    url: jdbc:mysql://10.1.2.190:3306/work-calendar?useUnicode=true&useSSL=false&serverTimezone=Asia/Shanghai
+    username: root
+    password: 12345
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+server:
+  port: 9901
+
+holiday:
+  cron: "0 0 3 * * ?"
+  fetch-on-startup: true
