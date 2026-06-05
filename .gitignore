@@ -1,3 +1,20 @@
+# IDE / 编辑器
+.idea/
+.vscode/
+*.iws
+*.iml
+*.ipr
+
+# Kiro
+.kiro/
+
+# 日志
+logs/
+*.log
+
+# 文档（不上传到仓库）
+API文档.md
+
 # Maven
 target/
 pom.xml.tag
